@@ -14,7 +14,9 @@ The project examines four environmental datasets:
 
 ## Dashboard Preview
 
-![AquaSense Dashboard](images/aquasense-dashboard.png)
+<img width="1908" height="840" alt="1" src="https://github.com/user-attachments/assets/1e538aa7-4cc5-4588-b027-4cbe95d261fb" />
+<img width="1902" height="872" alt="2" src="https://github.com/user-attachments/assets/0dd961eb-996c-4578-9809-db199847de30" />
+<img width="1914" height="840" alt="3" src="https://github.com/user-attachments/assets/8bc5e073-bed6-4eda-81cc-10a7e763179a" />
 
 ## Key Features
 
