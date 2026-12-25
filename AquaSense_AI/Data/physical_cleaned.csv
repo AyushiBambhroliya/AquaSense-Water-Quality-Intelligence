@@ -1,0 +1,1036 @@
+SlNo,Station,Agency,State LGD Code,State,District LGD Code,District,Tehsil,Block,Village,River,Basin,Tributary,Subtributary,SubSubtributary,Local River,Latitude,Longitude,Data Acquisition Time,Electric Conductivity (μS/cm),Colour,Odour,Turbidity (NTU),Temperature (ºC),Year
+1,CHANDAPUR(UCHHAL),CWC,24,Gujarat,459,Surat,VYARA,-,-,Tapi,Tapi,Nisu,-,-,Nisu,21.47722222,74.19555556,2021-11-01 08:00:00,535.0,Clear,Odour free,,20.0,2021
+2,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-01-01 08:00:00,680.0,Clear,Odour free,,16.0,2021
+3,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-06-01 08:00:00,378.0,Clear,Odour free,,27.0,2021
+4,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-07-22 08:00:00,305.0,Brown,Odour free,,26.0,2021
+5,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-08-02 08:00:00,418.0,Clear,Odour free,,26.0,2021
+6,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-08-11 08:00:00,377.0,Light Brown,Odour free,,27.0,2021
+7,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-08-21 08:00:00,373.0,Light Brown,Odour free,,28.0,2021
+8,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-09-01 08:00:00,350.0,Light Brown,Odour free,,26.0,2021
+9,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-09-13 08:00:00,170.0,Dark Brown,Odour free,,25.0,2021
+10,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-09-21 08:00:00,245.0,Brown,Odour free,,25.0,2021
+11,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-10-01 08:00:00,381.0,Light Brown,Odour free,,26.0,2021
+12,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-10-11 08:00:00,472.0,Clear,Odour free,,27.0,2021
+13,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2021-10-21 08:00:00,515.0,Clear,Odour free,,25.0,2021
+14,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-07-11 08:00:00,144.0,Brown,Odour free,,25.0,2022
+15,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-07-21 08:00:00,405.0,Light Brown,odour free,,26.0,2022
+16,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-08-01 08:00:00,435.3,Light Brown,Odour free,4.06,28.0,2022
+17,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-08-11 08:00:00,25.0,Brown,Odour free,253.0,,2022
+18,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-08-22 08:00:00,638.0,Light Brown,Odour free,33.8,27.0,2022
+19,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-09-01 08:00:00,495.2,Clear,Odour free,4.38,25.0,2022
+20,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-09-12 08:00:00,529.5,Clear,Odour free,9.0,26.0,2022
+21,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-09-21 08:00:00,643.0,Clear,Odour free,11.2,26.0,2022
+22,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-10-01 08:00:00,403.5,Clear,Odour free,4.44,27.0,2022
+23,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-10-11 08:00:00,476.0,Light Brown,Odour free,66.5,25.0,2022
+24,CHANWADA,CWC,24,Gujarat,461,Vadodara,DABHOI,-,-,Narmada,Narmada,Orsang,-,-,Orsang,22.05,73.46527778,2022-10-21 08:00:00,466.0,Clear,Odour free,4.8,24.0,2022
+25,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2021-01-01 08:30:00,879.0,Clear,Odour free,1.0,11.0,2021
+26,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2021-02-01 08:30:00,820.0,Clear,Odour free,1.0,9.0,2021
+27,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2021-03-01 08:30:00,1000.0,Clear,Odour free,1.0,17.0,2021
+28,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2021-09-21 08:30:00,764.0,,,5.0,29.0,2021
+29,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2021-10-04 08:30:00,800.0,Clear,odour free,2.0,27.0,2021
+30,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-08-01 08:30:00,579.0,Clear,Odour free,1.0,28.0,2022
+31,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-08-11 08:30:00,313.0,Brown,Odour free,79.0,24.8,2022
+32,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-08-22 08:30:00,388.0,Clear,Odour free,72.0,24.8,2022
+33,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-09-01 09:00:00,413.0,Clear,Odour free,2.0,31.1,2022
+34,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-09-12 09:00:00,411.0,Clear,odour free,59.0,28.0,2022
+35,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-09-21 09:00:00,497.0,Clear,odour free,47.0,27.0,2022
+36,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-10-03 09:00:00,600.0,,,2.0,23.0,2022
+37,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-10-11 09:00:00,589.0,Clear,Odour free,1.0,24.0,2022
+38,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-10-21 09:00:00,630.0,Clear,Odour free,1.0,23.0,2022
+39,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-11-01 09:00:00,622.0,Clear,odour free,4.0,23.0,2022
+40,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-11-14 09:00:00,633.0,,,3.0,21.0,2022
+41,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-11-21 09:00:00,688.0,Clear,Odour free,1.0,17.0,2022
+42,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2022-12-01 09:00:00,665.0,Clear,Odour free,1.0,20.0,2022
+43,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-06-21 09:00:00,527.0,Light Brown,odour free,13.0,26.0,2023
+44,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-07-03 09:00:00,444.0,Clear,odour free,1.0,27.0,2023
+45,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-07-11 09:00:00,336.0,Clear,odour free,55.0,27.0,2023
+46,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-07-21 09:30:00,530.0,Clear,odour free,1.0,28.0,2023
+47,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-08-01 09:30:00,399.0,Brown,odour free,17.0,26.0,2023
+48,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-08-10 09:30:00,562.0,Clear,odour free,10.0,25.0,2023
+49,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-08-21 09:30:00,608.0,Clear,Odour free,9.0,0.0,2023
+50,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-09-01 09:30:00,610.0,Clear,odour free,13.0,0.0,2023
+51,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-09-11 09:30:00,61.0,Clear,odour free,11.0,28.5,2023
+52,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-09-21 09:30:00,68.0,Light Brown,odour free,2.0,24.0,2023
+53,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-10-03 09:30:00,72.0,Clear,odour free,9.0,0.0,2023
+54,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-10-11 09:30:00,84.0,Clear,odour free,8.0,0.0,2023
+55,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-10-20 09:30:00,81.0,Clear,odour free,13.0,0.0,2023
+56,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2023-11-01 09:30:00,682.0,Clear,odour free,2.0,0.0,2023
+57,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2024-09-02 09:30:00,413.0,Clear,odour free,3.0,28.0,2024
+58,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2024-09-11 09:30:00,132.0,Clear,odour free,3.0,27.0,2024
+59,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2024-09-23 09:30:00,570.0,Clear,Odour free,4.0,29.0,2024
+60,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2024-10-03 09:30:00,137.0,Clear,odour free,4.0,29.0,2024
+61,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2024-10-14 09:30:00,516.0,Clear,odour free,3.0,28.0,2024
+62,Chitrasani -Duplicate,CWC,24,Gujarat,459,Surat,PALANPUR,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,Balaram,-,-,Balaram,24.28888889,72.49833333,2024-10-21 09:30:00,142.0,Clear,odour free,2.0,29.0,2024
+63,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2021-01-01 08:00:00,544.0,Clear,Odour free,1.0,20.0,2021
+64,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2021-02-01 08:30:00,439.0,Clear,Odour free,1.0,19.9,2021
+65,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2021-03-01 08:00:00,459.0,Clear,Odour free,1.0,13.8,2021
+66,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2021-04-01 08:00:00,428.0,Clear,Odour free,1.0,13.8,2021
+67,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2021-09-13 08:00:00,339.0,Brown,Odour free,1.0,23.0,2021
+68,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2021-09-21 08:00:00,387.0,Clear,odour free,5.0,24.0,2021
+69,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2021-10-04 08:30:00,309.0,Clear,odour free,3.0,26.0,2021
+70,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2021-10-11 20:30:00,377.0,Clear,Odour free,3.0,27.0,2021
+71,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2021-10-21 20:30:00,364.0,Clear,odour free,2.0,20.0,2021
+72,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-07-11 08:30:00,214.0,Brown,odour free,75.0,24.0,2022
+73,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-07-21 08:30:00,248.0,Light Brown,Odour free,79.0,25.5,2022
+74,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-08-01 08:30:00,294.0,Light Brown,Odour free,69.0,24.0,2022
+75,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-08-11 08:30:00,277.0,Light Brown,Odour free,27.0,23.0,2022
+76,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-08-22 08:00:00,321.0,Light Brown,Odour free,30.0,23.0,2022
+77,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-09-01 08:00:00,323.0,Light Brown,odour free,30.0,23.0,2022
+78,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-09-12 08:00:00,328.0,Light Brown,Odour free,34.0,24.0,2022
+79,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-09-21 08:00:00,338.0,Light Brown,odour free,30.0,32.0,2022
+80,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-10-03 08:00:00,312.0,,,10.0,22.0,2022
+81,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-10-11 08:00:00,390.0,Light Green,odour free,11.0,24.0,2022
+82,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-10-21 08:00:00,422.0,Clear,Odour free,6.0,17.0,2022
+83,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-11-01 08:00:00,484.0,,,12.0,17.0,2022
+84,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-11-14 08:00:00,521.0,Light Brown,Odour free,7.0,17.0,2022
+85,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-11-21 08:00:00,550.0,Light Brown,Odour free,7.0,14.0,2022
+86,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-12-01 08:00:00,549.0,Light Brown,odour free,19.0,12.0,2022
+87,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-12-12 08:00:00,596.0,Light Brown,odour free,5.0,9.0,2022
+88,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2022-12-21 08:00:00,584.0,Light Brown,Odour free,4.0,12.0,2022
+89,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-01-02 08:00:00,574.0,,,4.0,8.0,2023
+90,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-01-11 08:00:00,566.0,Clear,Odour free,3.0,7.0,2023
+91,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-01-23 08:00:00,564.0,Clear,odour free,3.0,5.0,2023
+92,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-02-01 08:00:00,548.0,Clear,odour free,3.0,8.0,2023
+93,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-02-13 08:00:00,540.0,Clear,odour free,3.0,8.0,2023
+94,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-02-21 08:00:00,558.0,Clear,odour free,4.0,9.0,2023
+95,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-03-01 08:00:00,548.0,Clear,Odour free,1.0,9.0,2023
+96,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-07-11 08:00:00,0.0,Clear,odour free,510.0,23.0,2023
+97,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-07-21 08:00:00,335.0,Light Brown,odour free,49.0,23.0,2023
+98,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-08-01 08:00:00,0.0,Light Brown,Odour free,27.0,24.0,2023
+99,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-08-10 08:00:00,404.0,Clear,odour free,12.0,22.0,2023
+100,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-08-21 08:00:00,0.0,Clear,Odour free,15.0,21.0,2023
+101,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-09-01 08:00:00,0.0,Light Brown,Odour free,18.0,23.0,2023
+102,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-09-11 08:00:00,458.0,Clear,odour free,3.0,23.0,2023
+103,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-09-21 08:00:00,0.0,Light Brown,Odour free,7.0,23.0,2023
+104,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-10-03 08:00:00,420.0,Brown,odour free,12.0,19.0,2023
+105,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-10-11 08:00:00,433.0,Clear,odour free,9.0,19.0,2023
+106,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-10-20 08:00:00,0.0,Light Brown,odour free,10.0,18.0,2023
+107,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-11-01 08:00:00,475.0,Clear,odour free,2.0,17.0,2023
+108,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-11-13 08:00:00,0.0,Clear,Odour free,4.0,16.0,2023
+109,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-11-21 08:00:00,496.0,Clear,odour free,2.0,17.0,2023
+110,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-12-01 08:00:00,496.0,Clear,Odour free,11.0,13.0,2023
+111,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-12-11 08:00:00,0.0,Clear,odour free,13.0,13.0,2023
+112,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2023-12-21 08:00:00,589.0,Light Brown,odour free,13.0,13.0,2023
+113,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-01-01 08:00:00,0.0,Clear,odour free,11.0,11.0,2024
+114,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-01-11 08:00:00,0.0,Clear,odour free,13.0,10.0,2024
+115,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-01-22 08:00:00,561.0,Light Brown,odour free,13.0,9.0,2024
+116,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-02-01 08:30:00,559.0,Clear,Odour free,11.0,,2024
+117,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-02-12 08:00:00,571.0,Clear,Odour free,13.0,13.0,2024
+118,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-02-21 08:00:00,0.0,Light Brown,odour free,13.0,12.0,2024
+119,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-03-01 08:00:00,0.0,Clear,odour free,12.0,20.0,2024
+120,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-03-11 08:00:00,577.0,Clear,odour free,12.0,12.0,2024
+121,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-03-21 08:00:00,0.0,Clear,odour free,10.0,14.0,2024
+122,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-04-01 08:00:00,0.0,Clear,odour free,6.0,17.0,2024
+123,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-08-01 08:00:00,277.0,Brown,odour free,17.0,26.0,2024
+124,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-08-12 08:00:00,586.0,Light Brown,odour free,11.0,28.0,2024
+125,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-08-21 08:00:00,627.0,Light Brown,Odour free,11.0,27.0,2024
+126,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-09-02 08:00:00,564.0,Light Brown,Odour free,7.0,28.0,2024
+127,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-09-11 08:00:00,466.0,Light Brown,odour free,7.0,28.0,2024
+128,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-09-23 08:00:00,487.0,Light Brown,odour free,5.0,26.0,2024
+129,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-10-03 08:00:00,592.0,Light Brown,odour free,4.0,27.0,2024
+130,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-10-14 08:00:00,575.0,Light Brown,odour free,7.0,27.0,2024
+131,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-10-21 08:00:00,588.0,Light Brown,odour free,5.0,25.0,2024
+132,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-11-01 08:00:00,624.0,Light Brown,odour free,3.0,25.0,2024
+133,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-11-12 08:00:00,733.0,Light Brown,odour free,2.0,25.0,2024
+134,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-11-21 08:00:00,622.0,Light Brown,odour free,2.0,17.0,2024
+135,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-12-02 08:00:00,683.0,Light Brown,odour free,3.0,15.0,2024
+136,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-12-11 08:00:00,688.0,Light Brown,odour free,3.0,9.0,2024
+137,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2024-12-23 08:00:00,666.0,Light Brown,odour free,2.0,10.0,2024
+138,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2025-01-01 08:00:00,703.0,Light Brown,odour free,2.0,13.0,2025
+139,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2025-01-12 08:00:00,704.0,Clear,odour free,2.0,10.0,2025
+140,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2025-01-21 08:00:00,705.0,Clear,odour free,2.0,12.0,2025
+141,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2025-02-03 08:00:00,830.0,Light Brown,odour free,2.0,15.0,2025
+142,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2025-02-11 08:00:00,836.0,Clear,Odour free,1.0,15.0,2025
+143,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2025-02-21 08:00:00,713.0,Clear,odour free,1.0,15.0,2025
+144,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2025-03-03 08:30:00,860.0,Clear,Odour free,2.0,18.0,2025
+145,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2025-03-11 08:30:00,902.0,Clear,odour free,2.0,18.0,2025
+146,Derol Bridge,CWC,24,Gujarat,458,Sabarkantha,HIMATNAGAR,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,23.57527778,72.80638889,2025-03-21 08:30:00,905.0,Clear,Odour free,2.0,20.0,2025
+147,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-01-01 08:00:00,639.0,Clear,Oder Free,,21.0,2021
+148,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-02-01 08:30:00,565.0,Clear,Odour free,,22.0,2021
+149,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-03-01 08:00:00,533.0,Clear,Odour free,,26.0,2021
+150,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-04-05 08:00:00,571.0,Clear,Odour free,,24.0,2021
+151,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-05-01 08:00:00,552.0,Clear,Odour free,,26.0,2021
+152,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-08-21 08:00:00,303.0,Light Brown,Odour free,,25.0,2021
+153,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-09-01 08:00:00,320.0,Clear,Odour free,,26.0,2021
+154,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-09-13 08:00:00,306.0,Brown,Odour free,,25.0,2021
+155,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-09-21 08:00:00,360.0,Light Brown,Odour free,,25.0,2021
+156,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-10-01 08:30:00,251.0,Light Brown,Odour free,,27.0,2021
+157,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2021-10-11 08:00:00,332.0,Light Brown,Odour free,,26.0,2021
+158,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2022-07-11 08:00:00,133.0,Brown,odour free,,26.0,2022
+159,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2022-07-21 08:30:00,265.0,Light Brown,Odour free,,26.0,2022
+160,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2022-08-01 08:00:00,250.0,Light Brown,Odour free,24.5,27.0,2022
+161,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2022-08-11 08:00:00,321.9,Light Brown,Odour free,91.4,29.0,2022
+162,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2022-08-22 08:00:00,270.0,Light Brown,Odour free,11.2,27.0,2022
+163,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2022-09-01 08:00:00,270.0,Light Brown,Odour free,1.28,26.0,2022
+164,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2022-09-12 08:00:00,270.0,Light Brown,Odour free,19.2,26.0,2022
+165,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2022-09-21 08:00:00,280.0,Light Brown,Odour free,83.2,,2022
+166,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2022-10-01 08:00:00,270.0,Clear,odour free,0.74,28.0,2022
+167,GADAT,CWC,24,Gujarat,459,Surat,PALSANA,-,-,Ambika,West flowing rivers from Tapi to Tadri,-,-,-,Ambika,20.85611111,72.98472222,2022-10-11 08:00:00,392.6,Clear,Odour free,4.11,27.0,2022
+168,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-01-01 08:00:00,1765.0,Clear,Odour free,1.0,17.5,2021
+169,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-02-01 08:00:00,1872.0,Clear,Odour free,1.0,15.8,2021
+170,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-03-01 08:00:00,1714.0,Clear,Odour free,3.0,22.1,2021
+171,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-04-01 08:00:00,1714.0,Clear,Odour free,3.0,22.1,2021
+172,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-05-03 08:00:00,1893.0,Clear,odour free,4.0,30.1,2021
+173,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-05-21 08:00:00,2007.0,Clear,odour free,8.0,28.6,2021
+174,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-06-01 08:00:00,1918.0,Clear,Oder Free,6.0,30.0,2021
+175,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-08-02 08:00:00,1501.0,Clear,Odour free,6.0,29.0,2021
+176,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-09-13 08:00:00,801.0,Clear,Odour free,3.0,28.1,2021
+177,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-09-21 08:00:00,37.0,Brown,odour free,4.0,29.2,2021
+178,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-10-04 08:00:00,518.0,Light Brown,odour free,2.0,30.1,2021
+179,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-10-11 20:00:00,712.0,Light Brown,Odour free,3.0,29.7,2021
+180,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-10-21 20:00:00,789.0,Clear,odour free,2.0,28.6,2021
+181,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-11-01 08:00:00,767.0,Clear,Odour free,2.0,28.0,2021
+182,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-11-11 20:00:00,1054.0,Clear,odour free,2.0,26.0,2021
+183,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-11-22 08:00:00,1230.0,Clear,odour free,2.0,27.0,2021
+184,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-12-01 08:00:00,1210.0,Clear,odour free,2.0,26.0,2021
+185,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-12-13 08:00:00,1440.0,Clear,Odour free,2.0,24.0,2021
+186,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2021-12-21 08:00:00,1241.0,Clear,Odour free,3.0,20.2,2021
+187,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-01-03 08:00:00,1390.0,Clear,Odour free,2.0,24.0,2022
+188,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-01-11 08:00:00,1293.0,Clear,odour free,2.0,18.2,2022
+189,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-01-21 08:00:00,1566.0,Clear,Odour free,3.0,21.0,2022
+190,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-02-01 08:00:00,1552.0,Clear,odour free,3.0,18.6,2022
+191,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-07-11 08:00:00,453.0,Brown,Odour free,29.0,27.8,2022
+192,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-07-21 08:00:00,799.0,Clear,Odour free,36.0,27.6,2022
+193,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-08-01 08:00:00,791.0,Clear,Odour free,16.0,29.5,2022
+194,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-08-11 08:00:00,563.0,Clear,Odour free,23.0,28.9,2022
+195,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-08-22 08:00:00,680.0,Light Brown,Odour free,25.0,28.0,2022
+196,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-09-01 08:00:00,762.0,Light Brown,Odour free,4.0,29.0,2022
+197,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-09-12 08:00:00,813.0,Light Brown,odour free,26.0,28.0,2022
+198,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-09-21 08:00:00,685.0,Light Brown,odour free,23.0,26.8,2022
+199,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-10-03 08:00:00,873.0,,,10.0,29.0,2022
+200,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-10-11 08:00:00,929.0,Light Brown,odour free,6.0,29.0,2022
+201,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-10-21 08:00:00,1114.0,Clear,Odour free,8.0,28.0,2022
+202,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-11-01 08:00:00,1226.0,Clear,odour free,16.0,27.0,2022
+203,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2022-11-14 08:00:00,1289.0,Clear,odour free,1.0,25.0,2022
+204,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2023-07-03 08:00:00,315.0,Brown,odour free,140.0,29.0,2023
+205,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2023-07-11 08:00:00,304.0,Brown,odour free,140.0,28.0,2023
+206,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2023-07-21 08:00:00,224.0,Brown,odour free,240.0,27.0,2023
+207,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2023-08-01 08:00:00,633.0,Clear,odour free,11.0,28.0,2023
+208,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2023-08-10 08:00:00,961.0,Clear,odour free,7.0,28.0,2023
+209,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2023-08-21 08:00:00,1016.0,Clear,Odour free,13.0,28.0,2023
+210,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2023-09-01 08:00:00,1246.0,Clear,odour free,3.0,31.0,2023
+211,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2023-09-11 08:00:00,1416.0,Clear,odour free,3.0,30.0,2023
+212,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2023-09-21 08:00:00,1443.0,Light Brown,odour free,1.0,29.0,2023
+213,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2023-10-03 08:00:00,1312.0,Clear,odour free,12.0,29.0,2023
+214,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-07-11 08:00:00,291.0,Brown,odour free,17.0,30.0,2024
+215,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-08-01 08:00:00,488.0,Brown,odour free,44.0,30.0,2024
+216,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-08-12 08:00:00,691.0,Brown,odour free,8.0,29.0,2024
+217,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-08-21 08:00:00,748.0,Clear,odour free,10.0,31.0,2024
+218,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-09-02 08:00:00,765.0,Light Brown,odour free,9.0,28.0,2024
+219,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-09-11 08:00:00,639.0,Clear,odour free,8.0,29.0,2024
+220,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-09-23 08:00:00,945.0,Light Brown,odour free,7.0,29.0,2024
+221,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-10-03 08:00:00,764.0,Light Brown,Odour free,7.0,30.0,2024
+222,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-10-14 08:00:00,846.0,Light Brown,odour free,6.0,30.0,2024
+223,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-10-21 08:00:00,768.0,Light Brown,odour free,4.0,28.0,2024
+224,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-11-01 08:00:00,997.0,Clear,odour free,3.0,26.0,2024
+225,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-11-12 08:00:00,1137.0,Clear,odour free,2.0,24.0,2024
+226,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-11-21 08:00:00,1150.0,Clear,odour free,2.0,25.0,2024
+227,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-12-02 08:00:00,1091.0,Clear,odour free,2.0,24.0,2024
+228,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-12-11 08:00:00,1472.0,Light Brown,Odour free,2.0,22.0,2024
+229,Ganod,CWC,24,Gujarat,457,Rajkot,UPLETA,-,-,Bhadar,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Bhadar,21.66555556,70.18083333,2024-12-23 09:00:00,1583.0,Clear,odour free,2.0,21.0,2024
+230,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-01-01 09:00:00,344.0,Clear,Odour free,,23.0,2021
+231,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-02-01 09:00:00,346.0,Clear,Odour free,,22.0,2021
+232,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-03-01 09:00:00,324.0,Clear,Odour free,,22.0,2021
+233,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-04-05 09:00:00,474.0,Clear,Odour free,,26.0,2021
+234,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-05-01 09:00:00,323.0,Clear,Odour free,,27.0,2021
+235,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-05-21 09:00:00,329.0,Clear,Odour free,,28.0,2021
+236,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-06-01 09:00:00,316.0,Clear,Odour free,,28.0,2021
+237,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-06-11 09:00:00,328.0,Clear,Odour free,,27.0,2021
+238,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-06-21 09:00:00,332.0,Clear,Odour free,,26.0,2021
+239,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-07-01 09:00:00,346.0,Clear,Odour free,,28.0,2021
+240,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-07-12 08:30:00,364.0,Clear,Odour free,,28.0,2021
+241,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-07-22 09:00:00,359.0,Light Brown,Odour free,,28.0,2021
+242,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-08-02 09:00:00,332.0,Brown,Odour free,,26.0,2021
+243,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-08-11 09:00:00,329.0,Clear,Odour free,,26.0,2021
+244,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-08-21 08:30:00,338.0,Clear,Odour free,,7.1,2021
+245,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-09-01 09:00:00,382.0,Clear,Odour free,,25.0,2021
+246,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-09-13 08:30:00,386.0,Clear,Odour free,,25.0,2021
+247,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-09-21 09:00:00,335.0,Clear,Odour free,,25.0,2021
+248,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-10-01 09:00:00,369.0,Clear,Odour free,,26.0,2021
+249,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-10-11 09:00:00,452.0,Clear,odour free,,25.0,2021
+250,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-10-21 09:00:00,364.0,Clear,Odour free,,24.0,2021
+251,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-11-01 09:00:00,334.0,Clear,Odour free,,22.0,2021
+252,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-11-11 09:00:00,328.0,Clear,Odour free,,19.0,2021
+253,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-11-22 09:00:00,317.0,Clear,Odour free,,24.0,2021
+254,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-12-01 09:00:00,322.0,Clear,Odour free,,20.0,2021
+255,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-12-13 09:00:00,,Clear,Odour free,,20.0,2021
+256,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2021-12-21 09:00:00,,Clear,Odour free,,17.0,2021
+257,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-01-01 09:00:00,,Clear,No Odour,,18.0,2022
+258,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-01-11 08:30:00,,Clear,No Odour,,18.0,2022
+259,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-01-21 09:00:00,,Clear,No Odour,,20.0,2022
+260,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-02-01 09:00:00,,Clear,No Odour,,18.0,2022
+261,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-02-14 09:00:00,,Clear,No Odour,,18.0,2022
+262,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-02-21 09:00:00,,Clear,No Odour,,18.0,2022
+263,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-03-01 09:00:00,,Clear,No Odour,,20.0,2022
+264,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-03-11 09:00:00,,Clear,No Odour,,24.0,2022
+265,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-03-21 08:30:00,412.0,Clear,No Odour,,23.0,2022
+266,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-04-01 09:00:00,369.0,Clear,No Odour,,26.0,2022
+267,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-04-21 09:00:00,330.0,,No Odour,,26.0,2022
+268,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-05-02 09:00:00,342.0,Clear,No Odour,,26.0,2022
+269,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-05-11 09:00:00,325.0,Clear,Odour free,,33.0,2022
+270,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-05-21 08:30:00,320.0,Clear,No Odour,,26.0,2022
+271,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-06-01 09:00:00,334.0,Clear,Odour free,,26.0,2022
+272,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-06-13 09:00:00,313.0,Clear,odour free,,26.0,2022
+273,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-06-21 09:00:00,327.0,Light Brown,odour free,,25.0,2022
+274,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-07-01 09:00:00,318.0,Clear,Oderless,,28.0,2022
+275,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-07-11 09:00:00,112.0,Light Brown,Odour free,,25.0,2022
+276,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-07-21 09:00:00,326.0,Light Brown,odour free,,25.0,2022
+277,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-08-01 09:00:00,285.2,Clear,Odour free,4.06,26.0,2022
+278,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-08-11 09:00:00,264.4,Clear,Odour free,6.68,28.0,2022
+279,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-08-22 09:00:00,250.4,Light Brown,Odour free,28.3,26.0,2022
+280,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-09-01 09:00:00,238.0,Light Brown,Odour free,18.9,26.0,2022
+281,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-09-12 09:00:00,222.4,Light Brown,Odour free,12.2,26.0,2022
+282,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-09-21 09:00:00,217.0,Clear,Odour free,5.42,26.0,2022
+283,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-10-01 09:00:00,239.5,Clear,odour free,1.6,26.0,2022
+284,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-10-11 09:00:00,235.0,Clear,Odour free,1.5,25.0,2022
+285,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-10-21 09:00:00,239.7,Clear,Odour free,1.19,25.0,2022
+286,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-11-01 08:30:00,225.0,Clear,Odour free,1.41,28.0,2022
+287,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-11-11 08:30:00,247.0,Clear,Odour free,0.66,27.0,2022
+288,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-11-21 08:30:00,263.0,Clear,Odour free,0.75,23.0,2022
+289,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-12-02 09:00:00,264.5,Clear,Odour free,0.85,22.0,2022
+290,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-12-12 09:00:00,270.2,Clear,Odour free,0.84,22.0,2022
+291,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2022-12-21 08:30:00,271.3,Clear,odour free,0.79,23.0,2022
+292,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-01-02 08:30:00,275.0,Clear,Odour less,1.37,20.0,2023
+293,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-01-11 08:30:00,290.1,Clear,Odour less,1.13,19.0,2023
+294,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-01-21 09:00:00,275.0,Clear,Odour less,0.62,21.0,2023
+295,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-02-01 08:30:00,298.0,Clear,Odour less,0.44,22.0,2023
+296,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-02-13 09:00:00,284.0,Clear,Odour less,0.5,21.0,2023
+297,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-02-21 09:00:00,238.0,Clear,Odour less,0.41,21.0,2023
+298,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-03-01 09:00:00,312.5,Clear,Odour less,0.98,20.0,2023
+299,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-03-13 09:00:00,296.2,Clear,Odour less,0.66,20.0,2023
+300,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-03-21 09:00:00,260.0,Clear,Odour less,1.05,22.0,2023
+301,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-04-01 09:00:00,288.0,Clear,Odour less,0.87,23.0,2023
+302,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-04-11 09:00:00,144.0,Clear,Odour less,0.92,25.0,2023
+303,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-04-21 09:00:00,306.0,Clear,Odour less,0.74,26.0,2023
+304,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-05-01 09:00:00,274.0,Clear,Odour free,0.89,25.0,2023
+305,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-05-11 09:00:00,302.0,Clear,Odour free,1.07,29.0,2023
+306,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-05-22 09:00:00,305.0,Clear,Odour free,0.99,32.0,2023
+307,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-06-01 09:00:00,313.0,Clear,Odour less,0.89,28.0,2023
+308,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-06-12 09:00:00,310.0,Clear,Odour less,0.96,28.0,2023
+309,Garudeshwar,CWC,24,Gujarat,452,Narmada,Narmada,-,-,Narmada,Narmada,-,-,-,Narmada,21.89,73.65,2023-06-21 09:00:00,310.0,Clear,Odour less,1.1,29.0,2023
+310,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2021-06-21 09:00:00,264.0,Green,odour free,9.0,31.0,2021
+311,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2022-08-22 08:00:00,256.0,Clear,odour free,5.0,28.0,2022
+312,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2022-09-01 08:00:00,240.0,Clear,Odour free,10.0,30.0,2022
+313,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2022-09-12 08:00:00,206.0,Clear,odour free,39.0,30.0,2022
+314,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2022-09-21 08:00:00,208.0,,,31.0,24.0,2022
+315,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2023-08-10 08:00:00,285.0,Clear,odour free,12.0,27.7,2023
+316,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2023-08-21 08:00:00,290.0,Clear,odour free,12.0,27.8,2023
+317,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2023-09-01 09:30:00,269.0,Clear,odour free,19.0,27.9,2023
+318,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2023-09-11 08:00:00,241.0,Clear,odour free,9.0,28.5,2023
+319,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2023-09-21 08:00:00,236.0,Light Brown,odour free,39.0,26.0,2023
+320,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2023-10-03 08:00:00,249.0,Clear,odour free,26.0,0.0,2023
+321,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2024-09-02 08:30:00,230.0,Clear,odour free,4.0,27.5,2024
+322,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2024-09-11 08:30:00,220.0,Clear,odour free,5.0,28.2,2024
+323,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2024-09-23 08:30:00,248.0,Clear,odour free,5.0,29.5,2024
+324,Kamalpur ,CWC,24,Gujarat,455,Patan,PATAN,-,-,Banas,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Banas,23.80833333,71.74416667,2024-10-03 09:00:00,278.0,Clear,odour free,3.0,30.0,2024
+325,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-01-01 08:30:00,465.0,Clear,Odour free,2.0,17.0,2021
+326,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-02-01 08:30:00,451.0,Clear,Odour free,1.0,15.0,2021
+327,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-03-01 08:30:00,427.0,Clear,Odour free,2.0,24.0,2021
+328,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-04-01 09:30:00,427.0,Clear,Odour free,2.0,24.0,2021
+329,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-05-03 08:30:00,422.0,Clear,odour free,2.0,32.0,2021
+330,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-05-21 08:30:00,399.0,Clear,odour free,5.0,30.0,2021
+331,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-06-01 08:30:00,434.0,Clear,Oder Free,4.0,9.2,2021
+332,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-06-11 08:30:00,327.0,Clear,odour free,2.0,34.0,2021
+333,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-06-21 08:30:00,346.0,Clear,Odour free,2.0,31.0,2021
+334,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-07-01 08:30:00,426.0,Clear,odour free,2.0,31.0,2021
+335,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-07-12 08:30:00,432.0,Clear,Odour free,3.0,32.0,2021
+336,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-07-22 08:30:00,453.0,Clear,Odour free,2.0,32.0,2021
+337,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-08-02 08:30:00,521.0,Clear,Odour free,4.0,30.0,2021
+338,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-08-11 08:30:00,478.0,Clear,Odour free,3.0,31.0,2021
+339,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-08-23 08:30:00,459.0,Clear,Odour free,4.0,29.0,2021
+340,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-09-02 08:30:00,500.0,Clear,Odour free,5.0,32.0,2021
+341,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-09-13 08:30:00,471.0,Light Brown,odour free,1.0,30.0,2021
+342,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-09-21 08:30:00,400.0,Clear,odour free,4.0,30.0,2021
+343,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-10-04 08:30:00,377.0,Clear,odour free,2.0,32.0,2021
+344,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-10-11 20:30:00,366.0,Clear,Odour free,4.0,32.0,2021
+345,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-10-21 20:30:00,399.0,Clear,Odour free,3.0,30.0,2021
+346,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-11-01 08:30:00,425.0,Clear,Odour free,3.0,27.0,2021
+347,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-11-11 20:30:00,371.0,Clear,Odour free,2.0,25.0,2021
+348,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-11-22 08:30:00,410.0,Clear,odour free,2.0,26.0,2021
+349,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-12-01 08:30:00,413.0,Clear,odour free,3.0,23.0,2021
+350,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-12-13 08:30:00,451.0,Clear,Odour free,1.0,24.0,2021
+351,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2021-12-21 08:30:00,,Clear,odour free,,9.59,2021
+352,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-01-03 08:30:00,397.0,Clear,Odour free,3.0,22.0,2022
+353,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-01-11 08:30:00,440.0,Clear,odour free,2.0,21.0,2022
+354,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-01-21 08:30:00,422.0,Clear,Odour free,1.0,23.0,2022
+355,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-02-01 08:30:00,413.0,Clear,Odour free,2.0,21.0,2022
+356,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-02-14 08:30:00,422.0,Clear,Odour free,2.0,24.0,2022
+357,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-02-21 08:30:00,419.0,Clear,Odour free,1.0,24.0,2022
+358,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-03-01 08:30:00,433.0,Clear,odour free,2.0,25.0,2022
+359,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-03-11 08:30:00,393.0,Clear,odour free,2.0,27.0,2022
+360,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-03-21 08:30:00,401.0,Clear,odour free,1.0,30.0,2022
+361,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-04-01 08:30:00,376.0,Clear,odour free,2.0,30.0,2022
+362,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-04-11 08:30:00,357.0,Clear,odour free,4.0,31.0,2022
+363,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-04-21 08:30:00,362.0,Clear,odour free,3.0,32.0,2022
+364,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-05-02 08:30:00,368.0,Clear,Odour free,2.0,32.0,2022
+365,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-05-11 08:30:00,366.0,Clear,odour free,2.0,34.0,2022
+366,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-05-23 08:30:00,430.0,Clear,Odour free,1.0,32.0,2022
+367,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-06-01 08:30:00,415.0,Clear,odour free,2.0,33.0,2022
+368,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-06-13 08:30:00,433.0,Clear,Odour free,1.0,32.0,2022
+369,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-06-21 08:30:00,414.0,Clear,Odour free,3.0,32.0,2022
+370,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-07-01 08:30:00,381.0,Clear,Odour free,1.0,33.0,2022
+371,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-07-11 08:30:00,372.0,Clear,Odour free,3.0,31.0,2022
+372,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-07-21 08:30:00,296.0,Clear,Odour free,30.0,30.0,2022
+373,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-08-01 08:30:00,358.0,Clear,Odour free,5.0,32.0,2022
+374,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-08-11 08:30:00,382.0,Clear,Odour free,2.0,29.0,2022
+375,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-08-22 08:30:00,330.0,Clear,Odour free,3.0,30.0,2022
+376,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-09-01 08:30:00,312.0,Clear,odour free,9.0,29.0,2022
+377,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-09-12 08:30:00,371.0,Clear,odour free,3.0,33.0,2022
+378,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-09-21 08:30:00,319.0,Clear,odour free,2.0,26.0,2022
+379,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-10-03 08:30:00,345.0,,,5.0,33.0,2022
+380,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-10-11 08:30:00,381.0,Clear,odour free,6.0,31.0,2022
+381,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-10-21 08:30:00,368.0,Clear,Odour free,3.0,29.0,2022
+382,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-11-01 08:30:00,421.0,Clear,odour free,4.0,28.0,2022
+383,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-11-14 08:30:00,440.0,Clear,odour free,4.0,27.0,2022
+384,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-11-21 08:30:00,455.0,Clear,Odour free,5.0,23.0,2022
+385,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-12-01 08:30:00,437.0,Clear,Odour free,4.0,24.0,2022
+386,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-12-12 08:30:00,468.0,Clear,odour free,1.0,24.0,2022
+387,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2022-12-21 08:30:00,466.0,Clear,odour free,2.0,24.0,2022
+388,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-01-02 08:30:00,449.0,,,2.0,21.0,2023
+389,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-01-11 08:30:00,476.0,Clear,Odour free,1.0,21.0,2023
+390,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-01-23 08:30:00,446.0,Clear,Odour free,1.0,20.0,2023
+391,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-02-01 08:30:00,444.0,Clear,Odour free,1.0,21.0,2023
+392,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-02-13 08:30:00,437.0,Clear,odour free,2.0,24.0,2023
+393,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-02-21 08:30:00,447.0,Clear,odour free,3.0,25.0,2023
+394,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-03-01 08:30:00,464.0,Clear,Odour free,2.0,26.0,2023
+395,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-03-13 08:30:00,464.0,Clear,odour free,3.0,27.0,2023
+396,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-03-21 08:30:00,432.0,Clear,odour free,3.0,27.0,2023
+397,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-04-02 08:30:00,458.0,Clear,Odour free,2.0,28.0,2023
+398,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-04-11 08:30:00,424.0,Clear,odour free,1.0,31.0,2023
+399,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-04-23 08:30:00,416.0,Clear,odour free,3.0,31.0,2023
+400,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-05-01 08:30:00,458.0,Clear,Odour free,1.0,28.0,2023
+401,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-05-11 08:30:00,453.0,Clear,odour free,1.0,33.0,2023
+402,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-05-22 08:30:00,442.0,Clear,odour free,1.0,33.0,2023
+403,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-06-01 08:30:00,433.0,Clear,odour free,2.0,33.0,2023
+404,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-06-12 08:30:00,446.0,Clear,odour free,3.0,33.0,2023
+405,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-06-21 08:30:00,456.0,Clear,odour free,1.0,32.0,2023
+406,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-07-03 08:30:00,354.0,Clear,odour free,4.0,31.0,2023
+407,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-07-11 08:30:00,412.0,Clear,odour free,1.0,32.0,2023
+408,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-07-21 08:30:00,217.0,Clear,odour free,190.0,31.0,2023
+409,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-08-01 08:30:00,409.0,Clear,odour free,13.0,30.0,2023
+410,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-08-10 08:30:00,436.0,Clear,odour free,10.0,31.0,2023
+411,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-08-21 08:30:00,486.0,Clear,odour free,8.0,31.0,2023
+412,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-09-01 08:30:00,463.0,Clear,Odour free,10.0,32.0,2023
+413,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-09-11 08:30:00,445.0,Clear,odour free,5.0,32.0,2023
+414,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-09-21 08:30:00,253.0,Light Brown,Odour free,62.0,29.0,2023
+415,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-10-03 08:30:00,331.0,Clear,odour free,9.0,31.0,2023
+416,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-10-11 08:30:00,352.0,Clear,Odour free,3.0,32.0,2023
+417,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-10-20 08:30:00,376.0,Clear,odour free,12.0,32.0,2023
+418,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-11-01 08:30:00,392.0,Clear,Odour free,1.0,29.0,2023
+419,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-11-13 08:30:00,394.0,Clear,odour free,2.0,27.0,2023
+420,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-11-21 08:30:00,416.0,Clear,Odour free,5.0,26.0,2023
+421,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-12-01 08:30:00,403.0,Clear,odour free,9.0,27.0,2023
+422,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-12-11 08:30:00,423.0,Clear,odour free,12.0,25.0,2023
+423,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2023-12-21 08:30:00,471.0,Clear,odour free,9.0,22.0,2023
+424,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-01-01 08:30:00,476.0,Clear,odour free,9.0,23.0,2024
+425,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-01-11 08:30:00,442.0,Clear,odour free,12.0,22.0,2024
+426,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-01-22 08:30:00,432.0,Clear,odour free,9.0,22.0,2024
+427,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-02-01 08:30:00,417.0,Clear,Odour free,9.0,22.0,2024
+428,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-02-12 08:30:00,425.0,Clear,odour free,12.0,24.0,2024
+429,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-02-21 08:30:00,446.0,Clear,odour free,9.0,26.0,2024
+430,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-03-01 08:30:00,464.0,Clear,Odour free,9.0,26.0,2024
+431,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-03-11 08:30:00,459.0,Clear,odour free,8.0,26.0,2024
+432,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-03-21 08:30:00,453.0,Clear,odour free,7.0,27.0,2024
+433,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-04-01 08:30:00,421.0,Clear,odour free,5.0,31.0,2024
+434,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-04-15 08:30:00,454.0,Clear,odour free,12.0,24.0,2024
+435,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-04-22 08:30:00,425.0,Clear,odour free,9.0,9.4,2024
+436,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-05-01 08:30:00,441.0,Clear,odour free,3.0,32.0,2024
+437,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-05-13 08:30:00,435.0,Clear,odour free,2.0,33.0,2024
+438,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-05-21 08:30:00,438.0,Clear,odour free,2.0,33.0,2024
+439,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-06-03 08:30:00,467.0,Clear,odour free,10.0,33.0,2024
+440,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-06-11 08:30:00,477.0,Clear,Odour free,15.0,33.0,2024
+441,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-06-21 08:30:00,495.0,Clear,odour free,15.0,31.0,2024
+442,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-07-01 08:30:00,486.0,Clear,odour free,9.0,29.0,2024
+443,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-07-11 08:30:00,454.0,Clear,odour free,10.0,32.0,2024
+444,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-07-22 08:30:00,418.0,Clear,odour free,12.0,32.0,2024
+445,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-08-01 08:30:00,411.0,Clear,odour free,11.0,32.0,2024
+446,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-08-12 08:30:00,426.0,Clear,odour free,12.0,31.0,2024
+447,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-08-21 08:30:00,358.0,Clear,Odour free,13.0,33.0,2024
+448,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-09-02 09:00:00,394.0,Light Brown,odour free,9.0,31.0,2024
+449,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-09-11 09:00:00,284.0,Brown,odour free,8.0,30.0,2024
+450,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-09-23 08:30:00,359.0,Clear,odour free,8.0,32.0,2024
+451,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-10-03 09:00:00,383.0,Clear,odour free,7.0,32.0,2024
+452,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-10-14 09:00:00,391.0,Clear,odour free,8.0,32.0,2024
+453,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-10-21 09:00:00,373.0,Clear,odour free,5.0,33.0,2024
+454,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-11-01 08:30:00,411.0,Clear,odour free,4.0,31.0,2024
+455,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-11-12 08:30:00,434.0,Clear,odour free,3.0,27.0,2024
+456,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-11-21 08:30:00,463.0,Clear,odour free,1.0,22.8,2024
+457,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-12-02 09:00:00,492.0,Clear,odour free,2.0,24.0,2024
+458,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-12-11 09:00:00,414.0,Clear,odour free,2.0,23.0,2024
+459,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2024-12-23 09:00:00,465.0,Clear,Odour free,3.0,20.2,2024
+460,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2025-01-01 09:30:00,503.0,Clear,odour free,2.0,23.0,2025
+461,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2025-01-12 09:30:00,506.0,Clear,Odour free,2.0,20.0,2025
+462,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2025-01-21 09:30:00,472.0,Clear,odour free,3.0,23.0,2025
+463,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2025-02-03 09:30:00,0.0,Clear,odour free,2.0,0.0,2025
+464,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2025-02-11 09:30:00,477.0,Clear,odour free,2.0,23.0,2025
+465,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2025-02-21 09:30:00,481.0,Clear,Odour free,2.0,27.0,2025
+466,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2025-03-03 08:30:00,489.0,Clear,odour free,2.0,27.0,2025
+467,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2025-03-11 08:30:00,478.0,Clear,odour free,2.0,28.0,2025
+468,Khanpur,CWC,24,Gujarat,440,Anand,ANAND,-,-,Mahi,Mahi,-,-,-,Mahi,22.535,73.14027778,2025-03-21 08:30:00,474.0,Clear,odour free,3.0,29.0,2025
+469,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-01-01 08:30:00,4030.0,Clear,Odour free,1.0,15.7,2021
+470,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-02-01 08:30:00,4833.0,Clear,Odour free,1.0,15.1,2021
+471,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-03-01 08:30:00,6233.0,Light Green,Odour free,1.0,23.8,2021
+472,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-04-01 08:30:00,7012.0,Light Green,Odour free,2.0,23.8,2021
+473,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-05-03 08:00:00,6053.0,Light Green,odour free,5.0,27.7,2021
+474,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-05-21 08:30:00,991.0,Light Green,odour free,30.0,28.9,2021
+475,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-06-01 08:32:00,3100.0,Light Green,Oder Free,7.0,29.0,2021
+476,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-06-11 08:30:00,323.0,Light Brown,Odour free,45.0,28.7,2021
+477,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-06-21 08:30:00,1658.0,Dark Brown,Odour free,47.0,25.0,2021
+478,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-07-01 08:30:00,1102.0,Light Green,Odour free,22.0,28.0,2021
+479,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-07-12 08:30:00,824.0,Light Brown,Odour free,63.0,27.0,2021
+480,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-07-22 08:30:00,3116.0,Light Brown,Odour free,5.0,27.0,2021
+481,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-08-02 08:30:00,3503.0,Clear,Odour free,7.0,26.7,2021
+482,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-08-11 08:00:00,4007.0,Clear,Odour free,6.0,26.5,2021
+483,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-08-23 08:30:00,586.0,Dark Brown,Odour free,8.0,27.0,2021
+484,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-09-02 08:30:00,2539.0,Brown,Odour free,6.0,25.6,2021
+485,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-09-13 08:30:00,1970.0,Clear,Oder Free,4.0,27.3,2021
+486,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-09-21 08:30:00,1184.0,Light Brown,odour free,8.0,28.2,2021
+487,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-10-04 08:30:00,1030.0,Light Brown,odour free,6.0,28.3,2021
+488,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-10-11 20:30:00,1124.0,Light Brown,Odour free,6.0,27.7,2021
+489,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-10-21 20:30:00,1616.0,Light Brown,odour free,5.0,27.2,2021
+490,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-11-01 08:30:00,2280.0,Light Green,Odour free,3.0,19.8,2021
+491,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-11-11 20:30:00,2680.0,Clear,odour free,1.0,21.5,2021
+492,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-11-22 08:30:00,3120.0,Clear,odour free,3.0,27.1,2021
+493,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-12-01 08:30:00,3100.0,Clear,odour free,3.0,21.3,2021
+494,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-12-13 08:30:00,3360.0,Light Green,Odour free,3.0,21.5,2021
+495,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2021-12-21 08:30:00,4348.0,Green,Odour free,4.0,16.4,2021
+496,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-01-03 08:30:00,4074.0,Clear,Odour free,3.0,19.7,2022
+497,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-01-11 08:30:00,3840.0,Green,Odour free,1.0,13.6,2022
+498,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-01-21 08:30:00,4502.0,Green,Odour free,2.0,20.2,2022
+499,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-02-01 08:30:00,4360.0,Clear,Odour free,4.0,18.6,2022
+500,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-02-14 08:30:00,4060.0,Green,Odour free,2.0,19.1,2022
+501,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-02-21 08:30:00,4700.0,Green,Odour free,3.0,18.7,2022
+502,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-03-01 08:30:00,450.0,Odour free,odour free,5.0,22.2,2022
+503,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-03-11 08:30:00,507.0,Clear,odour free,2.0,24.3,2022
+504,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-03-21 08:30:00,4640.0,Clear,odour free,3.0,25.4,2022
+505,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-04-01 08:30:00,5080.0,Clear,Odour free,5.0,26.5,2022
+506,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-04-11 08:30:00,5240.0,Clear,odour free,4.0,26.9,2022
+507,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-04-21 08:30:00,5060.0,Clear,odour free,3.0,26.7,2022
+508,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-05-02 08:30:00,5450.0,Light Green,Odour free,5.0,26.7,2022
+509,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-05-11 08:30:00,5480.0,Light Green,Odour free,12.0,28.6,2022
+510,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-05-23 08:30:00,5280.0,Clear,Odour free,14.0,27.2,2022
+511,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-06-01 08:30:00,5300.0,Clear,odour free,19.0,27.4,2022
+512,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-06-13 08:30:00,3620.0,Clear,Odour free,11.0,27.3,2022
+513,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-06-21 08:30:00,5240.0,Clear,Odour free,11.0,26.7,2022
+514,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-07-01 08:30:00,417.0,Brown,Odour free,90.0,27.3,2022
+515,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-07-11 08:30:00,768.0,Clear,Odour free,56.0,26.2,2022
+516,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-07-21 08:30:00,1378.0,Clear,Odour free,25.0,27.6,2022
+517,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-08-01 08:30:00,1480.0,Clear,Odour free,12.0,26.2,2022
+518,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-08-11 08:30:00,849.0,Clear,Odour free,38.0,29.1,2022
+519,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-08-22 08:30:00,1039.0,Clear,Odour free,32.0,28.2,2022
+520,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-09-01 08:30:00,1716.0,Clear,Odour free,29.0,27.0,2022
+521,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-09-12 08:30:00,549.0,Clear,odour free,70.0,27.7,2022
+522,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-09-21 08:30:00,1060.0,Clear,odour free,69.0,27.0,2022
+523,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-10-03 08:30:00,1864.0,,,12.0,25.7,2022
+524,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-10-11 08:30:00,3089.0,Clear,odour free,10.0,26.0,2022
+525,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-10-21 08:30:00,3623.0,Light Brown,Odour free,12.0,24.4,2022
+526,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-11-01 08:30:00,3494.0,Clear,odour free,15.0,20.0,2022
+527,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-11-14 08:30:00,3110.0,,,4.0,20.0,2022
+528,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-11-21 08:30:00,4249.0,Clear,odour free,16.0,17.0,2022
+529,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-12-01 08:30:00,3850.0,Clear,odour free,17.0,18.0,2022
+530,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-12-12 08:30:00,5349.0,Clear,odour free,6.0,18.0,2022
+531,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2022-12-21 08:30:00,3850.0,Clear,odour free,13.0,18.0,2022
+532,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-01-02 08:30:00,4550.0,Clear,odour free,13.0,14.0,2023
+533,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-01-11 08:30:00,4970.0,Clear,odour free,14.0,14.0,2023
+534,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-01-23 08:30:00,7088.0,Clear,odour free,10.0,11.0,2023
+535,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-02-01 08:30:00,5870.0,Clear,odour free,8.0,16.0,2023
+536,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-02-13 08:30:00,7901.0,Clear,odour free,8.0,19.0,2023
+537,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-02-21 08:30:00,8848.0,Clear,odour free,5.0,17.0,2023
+538,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-03-01 08:30:00,6270.0,Clear,odour free,9.0,20.0,2023
+539,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-03-13 08:30:00,9291.0,Clear,Odour free,7.0,23.0,2023
+540,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-03-21 08:30:00,3810.0,Clear,Odour free,8.0,21.0,2023
+541,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-04-02 08:30:00,4596.0,Clear,odour free,10.0,24.0,2023
+542,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-04-11 08:30:00,5320.0,Clear,odour free,9.0,25.0,2023
+543,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-04-23 08:30:00,4880.0,Clear,odour free,9.0,27.0,2023
+544,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-05-01 08:30:00,7200.0,Clear,odour free,5.0,28.0,2023
+545,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-05-11 08:30:00,14006.0,Clear,odour free,7.0,28.0,2023
+546,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-05-22 08:30:00,8930.0,Clear,odour free,8.0,28.0,2023
+547,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-06-01 08:30:00,15800.0,Dark Green,rotten egg,13.0,28.0,2023
+548,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-06-12 08:30:00,16750.0,Dark Green,rotten egg,12.0,28.0,2023
+549,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-06-21 08:30:00,4040.0,Clear,odour free,11.0,29.0,2023
+550,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-07-03 08:30:00,245.0,Light Brown,odour free,770.0,28.0,2023
+551,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-07-11 08:30:00,514.0,Light Brown,odour free,210.0,27.0,2023
+552,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-07-21 08:30:00,217.0,Light Brown,odour free,730.0,27.0,2023
+553,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-08-01 08:30:00,872.0,Light Brown,odour free,14.0,27.0,2023
+554,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-08-10 08:30:00,1441.0,Clear,odour free,6.0,28.0,2023
+555,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-08-21 08:30:00,1652.0,Clear,odour free,4.0,27.0,2023
+556,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-09-01 08:30:00,3188.0,Clear,odour free,9.0,28.0,2023
+557,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-09-11 08:30:00,2890.0,Clear,odour free,3.0,28.0,2023
+558,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-09-21 08:30:00,916.0,Light Brown,odour free,19.0,28.0,2023
+559,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-10-03 08:30:00,1774.0,Clear,odour free,10.0,26.0,2023
+560,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-10-11 08:30:00,3064.0,Clear,Odour free,10.0,26.0,2023
+561,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-10-20 08:30:00,3411.0,Clear,odour free,6.0,8.5,2023
+562,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-11-01 08:30:00,3680.0,Clear,odour free,2.0,23.0,2023
+563,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-11-13 08:30:00,3005.0,Clear,odour free,5.0,23.0,2023
+564,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-11-21 08:30:00,2660.0,Clear,Odour free,6.0,23.0,2023
+565,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-12-01 08:30:00,2009.0,Clear,odour free,10.0,23.0,2023
+566,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-12-11 08:30:00,2831.0,Clear,odour free,9.0,8.8,2023
+567,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2023-12-21 08:30:00,3340.0,Clear,odour free,12.0,19.0,2023
+568,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-01-01 08:30:00,3820.0,Clear,odour free,10.0,19.0,2024
+569,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-01-11 08:30:00,4300.0,Clear,odour free,9.0,19.0,2024
+570,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-01-22 08:30:00,4480.0,Clear,odour free,12.0,16.0,2024
+571,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-02-01 08:00:00,0.0,Clear,Odour free,10.0,,2024
+572,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-02-12 08:00:00,7439.0,Clear,odour free,9.0,18.0,2024
+573,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-02-21 08:30:00,5670.0,Clear,odour free,12.0,21.0,2024
+574,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-03-01 08:30:00,10350.0,Clear,odour free,8.0,21.0,2024
+575,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-03-11 08:30:00,6090.0,Clear,odour free,2.0,19.9,2024
+576,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-03-21 08:30:00,16300.0,Clear,Odour free,9.0,21.0,2024
+577,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-06-11 08:30:00,4463.0,Brown,odour free,25.0,29.1,2024
+578,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-06-21 08:30:00,1779.0,Light Brown,odour free,32.0,31.5,2024
+579,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-07-01 08:00:00,1179.0,Brown,odour free,16.0,28.9,2024
+580,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-07-11 08:00:00,375.0,Brown,odour free,16.0,29.8,2024
+581,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-07-22 08:00:00,1098.0,Brown,odour free,19.0,29.6,2024
+582,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-08-01 08:00:00,2103.0,Brown,odour free,16.0,28.0,2024
+583,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-08-12 08:00:00,2719.0,Clear,odour free,37.0,29.0,2024
+584,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-08-21 08:00:00,1995.0,Light Brown,odour free,62.0,29.2,2024
+585,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-09-02 08:00:00,633.0,Light Brown,odour free,29.0,28.4,2024
+586,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-09-11 08:00:00,1175.0,Light Brown,odour free,34.0,28.1,2024
+587,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-09-23 08:00:00,1454.0,Clear,odour free,18.0,28.6,2024
+588,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-10-03 08:00:00,745.0,Clear,Odour free,17.0,28.9,2024
+589,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-10-14 08:00:00,1129.0,Clear,odour free,13.0,28.3,2024
+590,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-10-21 08:00:00,525.0,Clear,odour free,9.0,26.6,2024
+591,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-11-01 08:00:00,1354.0,Clear,Odour free,3.0,26.8,2024
+592,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-11-12 08:00:00,2331.0,Clear,odour free,2.0,23.5,2024
+593,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-11-21 08:00:00,2658.0,Clear,odour free,3.0,21.5,2024
+594,Lowara,CWC,24,Gujarat,443,Bhavnagar,GARIADHAR,-,-,Shetrunji,West flowing rivers of Kutch and Saurashtra including Luni,-,-,-,Shetrunji,21.44388889,71.56027778,2024-12-02 08:00:00,3330.0,Clear,odour free,1.0,17.7,2024
+595,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-01-01 08:00:00,634.0,Clear,odour free,,20.0,2021
+596,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-02-01 08:10:00,604.0,Clear,odour free,,21.0,2021
+597,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-03-01 08:00:00,578.0,Clear,Odour free,,20.0,2021
+598,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-04-05 08:15:00,611.0,Clear,Odour free,,25.0,2021
+599,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-05-01 08:00:00,544.0,Clear,Odour free,,25.0,2021
+600,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-08-11 08:30:00,378.0,Light Brown,Odour free,,27.0,2021
+601,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-08-21 10:00:00,260.0,Light Brown,Odour free,,26.0,2021
+602,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-09-01 09:30:00,398.0,Light Brown,Odour free,,26.0,2021
+603,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-09-13 09:30:00,374.0,Light Brown,Odour free,,26.0,2021
+604,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-09-21 09:15:00,411.0,Clear,Odour free,,26.0,2021
+605,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-10-01 09:20:00,297.0,Light Brown,Odour free,,26.0,2021
+606,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-10-11 09:30:00,383.0,Light Brown,Odour free,,26.0,2021
+607,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2021-10-21 09:30:00,377.0,Clear,Odour free,,28.0,2021
+608,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-07-11 08:00:00,217.0,Brown,odour free,,28.0,2022
+609,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-07-21 09:20:00,279.0,Brown,odour free,,28.0,2022
+610,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-08-01 09:30:00,380.0,Light Brown,Oderless,42.9,28.0,2022
+611,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-08-11 09:30:00,330.5,Brown,Odour free,198.0,27.0,2022
+612,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-08-22 09:20:00,362.4,Light Brown,Odour free,38.1,27.0,2022
+613,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-09-01 09:20:00,288.0,Light Brown,odour free,47.3,26.0,2022
+614,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-09-12 09:30:00,359.6,Light Brown,Odour free,39.1,26.0,2022
+615,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-09-21 09:30:00,279.0,Clear,Odour free,39.0,26.0,2022
+616,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-10-01 09:30:00,416.2,Clear,odour free,0.92,27.0,2022
+617,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-10-11 09:30:00,218.0,Light Brown,Odour free,32.1,26.0,2022
+618,MAHUWA,CWC,24,Gujarat,459,Surat,BARDOLI,-,-,Purna,West flowing rivers from Tapi to Tadri,-,-,-,Purna,21.01444444,73.14027778,2022-10-21 09:30:00,399.6,Clear,Odour less,7.48,27.0,2022
+619,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-03-22 09:15:00,797.0,Clear,Odour free,,25.0,2021
+620,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-04-05 09:00:00,809.0,Clear,Odour free,,24.0,2021
+621,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-05-01 08:00:00,691.0,Clear,Odour free,,25.0,2021
+622,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-05-21 09:00:00,960.0,Clear,Odour free,,25.0,2021
+623,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-06-01 09:00:00,1046.0,Clear,Odour free,,25.0,2021
+624,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-06-11 09:00:00,740.0,Clear,Odour free,,29.0,2021
+625,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-06-21 09:15:00,960.0,Clear,Odour free,,29.0,2021
+626,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-07-01 09:00:00,896.0,Clear,Odour free,,24.0,2021
+627,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-07-12 09:15:00,940.0,Clear,Odour free,,25.0,2021
+628,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-07-22 09:00:00,908.0,Clear,Odour free,,28.0,2021
+629,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-08-02 08:00:00,1100.0,Clear,Odour free,,26.0,2021
+630,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-08-11 09:15:00,949.0,Clear,Odour free,,26.0,2021
+631,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-08-21 09:30:00,688.0,Light Brown,Odour free,,26.0,2021
+632,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-09-01 09:30:00,1276.0,Clear,Odour free,,29.0,2021
+633,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-09-13 09:30:00,1150.0,Light Brown,Odour free,,26.0,2021
+634,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-09-21 08:00:00,975.0,Light Brown,Odour free,,27.0,2021
+635,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-10-01 09:30:00,750.0,Light Brown,Odour free,,27.0,2021
+636,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-10-11 09:30:00,920.0,Clear,odour free,,29.0,2021
+637,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-10-21 08:30:00,960.0,Clear,Odour free,,24.0,2021
+638,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-11-01 08:30:00,1054.0,Clear,Odour free,,22.0,2021
+639,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-11-11 08:30:00,940.0,Clear,Odour free,,22.0,2021
+640,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-11-22 08:30:00,1014.0,Clear,Odour free,,27.0,2021
+641,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-12-01 08:30:00,980.0,Clear,Odour free,,24.0,2021
+642,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-12-13 08:30:00,960.0,Clear,No Odour,,22.0,2021
+643,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2021-12-21 08:30:00,96.0,Clear,Odour free,,17.0,2021
+644,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-01-01 08:30:00,98.0,Clear,No Odour,,17.0,2022
+645,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-02-01 08:45:00,196.0,Clear,No Odour,,17.0,2022
+646,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-02-11 08:45:00,,Clear,No Odour,,17.0,2022
+647,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-02-21 08:45:00,920.0,Clear,No Odour,,23.0,2022
+648,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-03-01 08:30:00,1960.0,Clear,No Odour,,21.0,2022
+649,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-03-11 08:45:00,0.82,Clear,No Odour,,22.0,2022
+650,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-04-01 08:45:00,738.0,Clear,No Odour,,25.0,2022
+651,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-04-11 08:30:00,679.0,Clear,No Odour,,26.0,2022
+652,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-04-21 08:45:00,653.0,,No Odour,,27.0,2022
+653,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-05-02 08:45:00,660.0,Clear,No Odour,,29.0,2022
+654,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-05-11 08:45:00,672.0,Clear,Odour free,,31.0,2022
+655,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-05-21 08:45:00,715.0,Clear,No Odour,,31.0,2022
+656,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-06-01 08:45:00,,Clear,Oder Free,,24.0,2022
+657,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-06-13 08:45:00,676.0,Clear,odour free,,24.0,2022
+658,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-06-21 08:45:00,649.0,Colorless,Odour free,,20.0,2022
+659,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-07-01 08:45:00,383.0,Brown,Oder Free,,18.0,2022
+660,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-07-11 08:45:00,490.0,Brown,Odour free,,19.0,2022
+661,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-07-21 08:45:00,843.0,Clear,odour free,,19.0,2022
+662,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-08-01 08:45:00,1160.0,Clear,Odour free,8.11,22.0,2022
+663,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-08-11 08:45:00,770.4,Light Brown,Odour free,54.3,20.0,2022
+664,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-08-22 08:45:00,910.0,Clear,Odour free,17.1,22.0,2022
+665,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-09-01 08:45:00,1070.0,Light Brown,Odour free,67.7,22.0,2022
+666,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-09-12 08:45:00,694.7,Light Brown,Odour free,53.0,22.0,2022
+667,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-09-21 08:45:00,1031.0,Clear,Odour free,3.36,23.0,2022
+668,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-10-01 08:45:00,1420.0,Clear,Odour free,3.45,25.0,2022
+669,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-10-11 08:45:00,1130.0,Clear,odour free,20.2,26.0,2022
+670,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-10-21 08:45:00,1090.0,Clear,Odour free,6.9,25.0,2022
+671,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-11-01 08:45:00,876.8,Clear,Odour free,7.77,24.0,2022
+672,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-11-11 08:45:00,1310.0,Clear,odour free,13.1,25.0,2022
+673,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-11-21 08:45:00,680.0,Clear,Odour free,16.1,24.0,2022
+674,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-12-02 08:45:00,1442.0,Clear,Odour free,5.91,24.0,2022
+675,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-12-12 08:45:00,708.4,Clear,Odour free,11.7,27.0,2022
+676,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2022-12-21 08:45:00,754.4,Clear,Odour free,16.3,23.0,2022
+677,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-01-02 08:45:00,660.0,Clear,Odour less,5.13,20.0,2023
+678,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-01-11 08:45:00,1160.0,Clear,Odour less,3.78,19.0,2023
+679,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-01-21 08:45:00,1090.0,Clear,Odour less,1.31,18.0,2023
+680,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-02-01 08:45:00,1349.0,Clear,Odour less,1.21,20.0,2023
+681,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-02-13 08:45:00,332.0,Clear,Odour less,0.49,22.0,2023
+682,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-02-21 08:45:00,904.3,Clear,Odour less,0.41,23.0,2023
+683,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-03-01 08:45:00,324.0,Clear,Odour less,1.0,22.0,2023
+684,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-03-13 08:45:00,328.0,Clear,Odour less,10.0,22.0,2023
+685,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-03-21 08:45:00,696.1,Clear,Odour less,5.81,23.0,2023
+686,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-04-01 08:45:00,300.0,Clear,Odour less,18.3,23.0,2023
+687,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-04-11 08:45:00,373.0,Clear,Odour less,15.3,26.0,2023
+688,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-04-21 16:37:00,609.6,Clear,Odour less,13.0,26.0,2023
+689,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-05-01 08:45:00,639.0,Clear,Odour free,9.03,28.0,2023
+690,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-05-11 08:45:00,785.0,Clear,Odour free,6.43,28.0,2023
+691,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-05-22 08:45:00,478.0,Clear,septic,9.31,30.0,2023
+692,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-06-01 08:45:00,632.0,Clear,Odour less,8.89,29.0,2023
+693,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-06-12 08:45:00,266.0,Clear,Odour less,9.26,26.0,2023
+694,MOTINAROLI,CWC,24,Gujarat,459,Surat,MANGROL,MANGROL,Kim_road,Kim,Narmada,-,-,-,Kim,21.23777778,72.96333333,2023-06-21 08:45:00,677.0,Clear,Odour less,5.97,32.0,2023
+695,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-01-01 09:30:00,996.0,Clear,septic,,22.0,2021
+696,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-01-11 09:20:00,955.0,Clear,septic,,20.0,2021
+697,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-01-21 09:10:00,938.0,Clear,septic,,18.0,2021
+698,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-02-01 09:30:00,975.0,Clear,septic,,18.0,2021
+699,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-02-11 09:10:00,944.0,Clear,septic,,16.0,2021
+700,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-02-22 08:45:00,918.0,Clear,septic,,21.0,2021
+701,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-03-01 09:10:00,987.0,Clear,septic,,22.0,2021
+702,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-03-11 09:40:00,992.0,Clear,septic,,19.0,2021
+703,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-03-22 09:15:00,967.0,Clear,septic,,23.0,2021
+704,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-04-05 09:15:00,1154.0,Clear,septic,,25.0,2021
+705,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-04-12 08:45:00,1102.0,Clear,septic,,26.0,2021
+706,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-04-21 08:45:00,1176.0,Clear,septic,,25.0,2021
+707,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-05-01 08:00:00,1145.0,Clear,septic,,25.0,2021
+708,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-05-11 08:00:00,1481.0,Clear,septic,,25.0,2021
+709,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-05-21 08:45:00,1180.0,Clear,septic,,23.0,2021
+710,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-06-01 09:00:00,553.0,Clear,septic,,26.0,2021
+711,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-06-11 08:40:00,523.0,Clear,septic,,24.0,2021
+712,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-06-21 09:20:00,758.0,Clear,septic,,22.0,2021
+713,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-07-01 08:40:00,870.0,Clear,septic,,24.0,2021
+714,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-07-12 08:45:00,1308.0,Clear,septic,,24.0,2021
+715,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-07-22 08:45:00,696.0,Light Brown,septic,,24.0,2021
+716,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-08-02 08:45:00,930.0,Clear,septic,,24.0,2021
+717,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-08-11 08:00:00,1102.0,Clear,septic,,23.0,2021
+718,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-08-21 09:30:00,884.0,Clear,septic,,22.0,2021
+719,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-09-01 09:10:00,984.0,Clear,septic,,20.0,2021
+720,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-09-13 08:45:00,341.0,Light Brown,Odour free,,22.0,2021
+721,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-09-21 08:45:00,452.0,Light Brown,odour free,,21.0,2021
+722,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-10-01 08:25:00,338.0,Light Brown,Odour free,,23.0,2021
+723,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-10-11 08:45:00,856.0,Light Brown,Odour free,,25.0,2021
+724,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-10-21 08:45:00,1229.0,Clear,septic,,20.0,2021
+725,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-11-01 08:45:00,1438.0,Clear,septic,,24.0,2021
+726,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-11-11 08:45:00,1376.0,Clear,septic,,22.0,2021
+727,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-11-22 08:45:00,1169.0,Clear,septic,,21.0,2021
+728,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-12-01 08:45:00,1220.0,Clear,septic,,19.0,2021
+729,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-12-13 08:45:00,,Clear,septic,,18.0,2021
+730,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2021-12-21 08:45:00,,Clear,Odour free,,13.0,2021
+731,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-01-01 08:45:00,,Clear,septic,,14.0,2022
+732,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-01-11 08:45:00,,Clear,septic,,10.0,2022
+733,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-01-21 08:45:00,,Clear,septic,,11.0,2022
+734,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-02-01 08:45:00,,Clear,septic,,12.0,2022
+735,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-02-11 08:45:00,,Clear,septic,,14.0,2022
+736,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-02-21 08:45:00,,Clear,septic,,18.0,2022
+737,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-03-01 08:45:00,,Clear,septic,,19.0,2022
+738,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-03-11 08:45:00,,Clear,septic,,18.0,2022
+739,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-03-21 08:45:00,793.0,Clear,septic,,22.0,2022
+740,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-04-01 08:45:00,1010.0,Clear,septic,,18.0,2022
+741,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-04-11 08:45:00,1665.0,Clear,septic,,20.0,2022
+742,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-04-21 09:40:00,1702.0,,septic,,20.0,2022
+743,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-05-02 09:25:00,1686.0,Clear,septic,,26.0,2022
+744,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-05-11 08:45:00,1626.0,Clear,septic,,27.0,2022
+745,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-05-21 08:50:00,1652.0,Clear,septic,,25.0,2022
+746,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-06-01 09:10:00,1700.0,Clear,septic,,28.0,2022
+747,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-06-13 09:10:00,1.7,Clear,septic,,26.0,2022
+748,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-06-21 09:10:00,1303.0,Light Brown,Unpleasant,,24.0,2022
+749,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-07-01 09:20:00,1.3,,,,25.0,2022
+750,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-07-11 09:20:00,1100.0,Light Brown,Odour free,,20.0,2022
+751,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-07-21 10:10:00,1200.0,Light Brown,Fishy.,,22.0,2022
+752,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-08-01 10:00:00,6.8,Clear,septic,9.89,,2022
+753,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-08-11 10:00:00,872.8,Clear,septic,17.5,26.0,2022
+754,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-08-22 10:10:00,900.0,Clear,septic,3.21,28.0,2022
+755,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-09-01 10:10:00,1062.0,Clear,Odour free,2.93,27.0,2022
+756,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-09-12 10:10:00,1100.0,Clear,Unpleasant,9.22,27.0,2022
+757,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-09-21 10:00:00,1100.0,Clear,Unpleasant,1.06,9.6,2022
+758,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-10-01 10:20:00,1046.0,Clear,Unpleasant,2.8,29.0,2022
+759,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-10-11 10:10:00,1100.0,Clear,Unpleasant,11.4,26.0,2022
+760,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-10-21 10:15:00,1100.0,Clear,septic,9.8,24.0,2022
+761,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-11-01 10:20:00,1226.0,Clear,Unpleasant,9.61,21.0,2022
+762,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-11-11 10:20:00,1008.0,Clear,Unpleasant,6.47,22.0,2022
+763,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-11-21 10:30:00,939.7,Clear,septic,5.14,19.0,2022
+764,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-12-02 10:30:00,1500.0,Clear,septic,9.3,22.9,2022
+765,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-12-12 10:00:00,1300.0,Clear,septic,9.88,23.4,2022
+766,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2022-12-21 10:30:00,1200.0,Clear,odour free,7.59,23.0,2022
+767,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-01-02 10:10:00,871.4,Clear,septic,8.13,20.5,2023
+768,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-01-11 10:10:00,1200.0,Clear,septic,5.01,21.0,2023
+769,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-01-21 10:10:00,1300.0,Clear,septic,4.2,20.0,2023
+770,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-02-01 10:00:00,1200.0,Clear,septic,2.16,20.8,2023
+771,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-02-13 10:30:00,1300.0,Clear,septic,1.08,21.0,2023
+772,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-02-21 10:20:00,900.1,Clear,septic,0.89,23.9,2023
+773,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-03-01 10:30:00,1100.0,Clear,septic,2.59,24.0,2023
+774,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-03-13 10:30:00,1100.0,Clear,septic,5.16,26.0,2023
+775,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-03-21 10:30:00,860.8,Clear,septic,7.56,25.5,2023
+776,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-04-01 10:30:00,960.8,Clear,septic,7.67,27.0,2023
+777,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-04-11 10:20:00,1200.0,Clear,septic,4.2,27.5,2023
+778,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-04-21 10:30:00,1200.0,Clear,septic,8.59,29.0,2023
+779,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-05-01 10:20:00,1200.0,Clear,septic,6.13,29.5,2023
+780,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-05-11 10:30:00,1256.0,Clear,Odour free,7.75,30.0,2023
+781,PINGALWADA,CWC,24,Gujarat,461,Vadodara,VADODARA,-,-,Dhadhar,Narmada,-,-,-,Dhadhar,22.11083333,73.07861111,2023-05-22 10:20:00,1100.0,Clear,odour free,11.8,30.0,2023
+782,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-01-01 08:00:00,310.0,Clear,Odour free,,15.0,2021
+783,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-02-01 08:00:00,302.0,Clear,Odour free,,17.0,2021
+784,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-03-01 08:00:00,251.0,Clear,odour free,,30.0,2021
+785,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-04-05 08:00:00,260.0,Clear,Odour free,,29.0,2021
+786,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-05-03 08:00:00,263.0,Clear,Odour free,,30.0,2021
+787,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-05-21 08:00:00,269.0,Clear,Odour free,,30.0,2021
+788,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-06-01 08:00:00,292.0,Clear,Odour free,,30.0,2021
+789,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-06-11 08:00:00,239.0,Clear,Odour free,,29.0,2021
+790,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-06-21 08:00:00,252.0,Clear,Odour free,,29.0,2021
+791,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-07-01 08:00:00,275.0,Clear,Odour free,,28.0,2021
+792,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-07-12 08:00:00,287.0,Clear,Odour free,,29.0,2021
+793,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-07-22 08:00:00,200.0,Brown,Odour free,,28.0,2021
+794,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-08-02 08:00:00,204.0,Brown,Odour free,,29.0,2021
+795,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-08-11 08:00:00,228.0,Brown,Odour free,,28.0,2021
+796,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-08-21 08:00:00,225.0,Light Brown,Odour free,,26.0,2021
+797,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-09-01 08:00:00,190.0,Brown,Odour free,,28.0,2021
+798,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-09-13 08:00:00,186.0,Light Brown,Odour free,,29.0,2021
+799,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-09-21 08:00:00,194.0,Light Brown,Odour free,,28.0,2021
+800,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-10-04 08:00:00,243.0,Light Brown,Odour free,,29.0,2021
+801,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-10-11 08:00:00,226.0,Clear,Odour free,,28.0,2021
+802,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-10-21 08:00:00,193.0,Clear,Odour free,,27.0,2021
+803,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-11-01 08:00:00,214.0,Clear,Odour free,,28.0,2021
+804,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-11-11 08:00:00,224.0,Clear,Odour free,,27.0,2021
+805,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-11-22 08:00:00,265.0,Clear,Odour free,,26.0,2021
+806,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-12-01 08:00:00,270.0,Clear,Odour free,,26.0,2021
+807,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-12-13 08:00:00,,Clear,Odour free,,25.0,2021
+808,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2021-12-21 08:30:00,,Clear,Odour free,,25.0,2021
+809,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-01-03 08:00:00,,Clear,No Odour,,25.0,2022
+810,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-01-11 08:30:00,,Clear,Odour free,,22.0,2022
+811,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-01-21 08:00:00,,Clear,Odour free,,27.0,2022
+812,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-02-01 08:00:00,,Clear,Unpleasant,,25.0,2022
+813,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-02-14 08:00:00,,Clear,Unpleasant,,25.0,2022
+814,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-02-21 08:00:00,,Clear,Unpleasant,,26.0,2022
+815,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-03-01 08:00:00,,Clear,Unpleasant,,25.0,2022
+816,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-03-14 08:00:00,,Clear,Clear,,29.0,2022
+817,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-03-21 08:00:00,229.0,Clear,No Odour,,29.0,2022
+818,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-04-01 08:45:00,245.0,Clear,No Odour,,30.0,2022
+819,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-04-11 08:00:00,247.0,Clear,No Odour,,30.0,2022
+820,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-04-12 08:00:00,241.0,,Unpleasant,,29.0,2022
+821,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-05-02 08:00:00,239.0,Clear,No Odour,,32.0,2022
+822,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-05-11 08:00:00,236.0,Clear,Unpleasant,,32.0,2022
+823,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-05-23 08:00:00,234.0,Clear,Unpleasant,,30.0,2022
+824,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-06-01 08:00:00,,Clear,Oder Free,,32.0,2022
+825,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-06-13 08:00:00,231.0,Clear,odour free,,29.0,2022
+826,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-06-21 08:00:00,239.0,Clear,Odour free,,28.0,2022
+827,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-07-01 08:00:00,249.0,Clear,odour free,,28.0,2022
+828,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-07-11 08:00:00,375.0,Light Brown,Odour free,,28.0,2022
+829,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-07-21 08:00:00,210.0,Light Brown,odour free,,28.0,2022
+830,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-08-01 08:00:00,179.2,Light Brown,Odour free,54.9,28.0,2022
+831,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-08-11 08:00:00,177.7,Light Brown,Odour free,70.7,27.0,2022
+832,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-08-22 08:00:00,166.0,Light Brown,Odour free,35.6,28.0,2022
+833,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-09-01 08:00:00,202.7,Light Brown,Odour free,9.77,28.0,2022
+834,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-09-12 08:00:00,178.0,Light Brown,Odour free,,27.0,2022
+835,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-09-21 08:00:00,150.5,Clear,odour free,7.47,28.0,2022
+836,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-10-03 08:00:00,179.0,Clear,Odour free,3.94,29.0,2022
+837,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-10-11 08:00:00,214.1,Clear,Odour free,0.95,29.0,2022
+838,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-10-21 08:00:00,164.8,Clear,Odour free,6.75,29.0,2022
+839,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-11-01 08:00:00,203.2,Clear,fishy,,27.0,2022
+840,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-11-14 08:00:00,219.7,Clear,Odour free,2.36,27.0,2022
+841,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-11-21 08:00:00,251.1,Clear,Odour free,4.21,26.0,2022
+842,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-12-02 08:00:00,248.6,Clear,Odour free,2.58,27.0,2022
+843,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-12-12 08:00:00,249.1,Clear,Odour free,2.96,28.0,2022
+844,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2022-12-21 08:00:00,,Clear,Odour free,2.95,26.0,2022
+845,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-01-02 08:00:00,241.0,Clear,Odour less,1.71,26.0,2023
+846,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-01-11 08:00:00,213.6,Clear,Odour less,2.07,25.0,2023
+847,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-01-23 08:00:00,204.1,Clear,Odour less,1.66,26.0,2023
+848,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-02-01 08:00:00,223.9,Clear,Odour less,6.53,25.0,2023
+849,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-02-13 08:00:00,240.5,Clear,Odour less,0.58,27.0,2023
+850,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-02-21 08:00:00,220.6,Clear,Odour less,0.7,27.0,2023
+851,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-03-01 08:00:00,231.5,Clear,Odour less,0.85,27.0,2023
+852,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-03-13 08:00:00,220.3,Clear,Odour less,2.65,26.0,2023
+853,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-03-21 08:00:00,254.0,Clear,Odour less,4.43,28.0,2023
+854,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-04-03 08:00:00,218.6,Clear,Odour less,2.84,28.0,2023
+855,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-04-11 08:00:00,216.4,Clear,Odour less,1.25,26.0,2023
+856,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-04-21 08:00:00,216.2,Clear,Odour less,1.75,29.0,2023
+857,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-05-01 08:00:00,218.0,Clear,Odour free,1.99,29.0,2023
+858,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-05-11 08:00:00,204.0,Clear,Odour free,0.98,30.0,2023
+859,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-05-22 08:00:00,210.0,Clear,Odour free,1.32,30.0,2023
+860,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-06-01 08:00:00,212.0,Clear,Odour less,1.57,31.0,2023
+861,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-06-12 08:00:00,213.0,Clear,Odour less,2.2,30.0,2023
+862,VAPI,CWC,24,Gujarat,462,Valsad,VALSAD,-,-,Daman Ganga,West flowing rivers from Tapi to Tadri,-,-,-,Daman Ganga,20.37,72.88,2023-06-21 08:00:00,217.0,Clear,Odour less,1.63,30.0,2023
+863,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-01-01 08:29:00,2893.0,Other,Unpleasant,54.0,15.0,2021
+864,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-01-11 08:30:00,2788.0,Other,Unpleasant,37.0,20.0,2021
+865,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-01-21 08:30:00,2180.0,Other,Odour free,41.0,19.0,2021
+866,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-02-01 08:30:00,1964.0,Other,Unpleasant,58.0,16.0,2021
+867,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-02-11 08:30:00,2050.0,Clear,Odour free,36.0,19.0,2021
+868,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-02-22 08:30:00,2685.0,Other,Unpleasant,40.0,17.0,2021
+869,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-03-01 08:30:00,1664.0,Other,Unpleasant,38.0,20.0,2021
+870,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-03-11 08:30:00,2610.0,Other,Unpleasant,28.0,24.0,2021
+871,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-03-22 08:30:00,2220.0,Other,Unpleasant,21.0,23.0,2021
+872,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-04-01 08:30:00,1664.0,Other,Unpleasant,36.0,20.0,2021
+873,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-04-12 08:30:00,1849.0,Other,Unpleasant,30.0,24.0,2021
+874,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-04-22 08:30:00,2671.0,Other,Odour free,27.0,23.0,2021
+875,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-05-03 08:30:00,2319.0,Other,Unpleasant,21.0,26.0,2021
+876,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-05-11 08:30:00,2424.0,,,30.0,27.0,2021
+877,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-05-21 08:30:00,1260.0,Other,Unpleasant,23.0,25.0,2021
+878,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-06-01 09:30:00,1464.0,Other,Unpleasant,19.0,8.1,2021
+879,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-06-11 09:30:00,2087.0,Other,Unpleasant,38.0,27.0,2021
+880,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-06-21 09:30:00,1465.0,Other,Unpleasant,37.0,26.0,2021
+881,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-07-01 09:30:00,1623.0,Other,Unpleasant,30.0,28.0,2021
+882,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-07-12 09:30:00,1943.0,Other,Unpleasant,24.0,27.0,2021
+883,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-07-22 09:30:00,2060.0,Other,Unpleasant,19.0,25.0,2021
+884,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-08-02 09:35:00,2788.0,Other,Unpleasant,38.0,27.0,2021
+885,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-08-11 09:30:00,2380.0,Other,Unpleasant,26.0,28.0,2021
+886,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-08-23 09:30:00,1973.0,Other,Unpleasant,32.0,27.0,2021
+887,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-09-02 09:30:00,2581.0,Other,Unpleasant,32.0,28.0,2021
+888,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-09-13 09:30:00,2130.0,Other,Unpleasant,32.0,28.0,2021
+889,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-09-21 09:30:00,1668.0,Other,Unpleasant,36.0,28.1,2021
+890,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-10-04 09:31:00,1782.0,Other,Unpleasant,33.0,27.0,2021
+891,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-10-11 21:25:00,1723.0,Other,Unpleasant,37.0,27.0,2021
+892,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-10-21 21:30:00,2091.0,Other,Unpleasant,34.0,25.0,2021
+893,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-11-01 09:30:00,2696.0,Other,Odour free,38.0,26.0,2021
+894,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-11-11 09:31:00,1854.0,Other,Unpleasant,39.0,20.0,2021
+895,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-11-22 09:30:00,1992.0,Other,Unpleasant,41.0,20.0,2021
+896,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-12-01 09:30:00,2200.0,Other,Unpleasant,38.0,18.0,2021
+897,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-12-13 09:25:00,2070.0,Other,Unpleasant,42.0,20.0,2021
+898,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2021-12-21 09:30:00,2100.0,Other,Unpleasant,42.0,18.0,2021
+899,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-01-03 09:30:00,2444.0,Other,Unpleasant,38.0,22.0,2022
+900,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-01-11 09:30:00,2724.0,Other,odour free,39.0,19.0,2022
+901,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-01-21 09:30:00,2487.0,Other,Unpleasant,46.0,19.0,2022
+902,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-02-01 09:30:00,2376.0,Other,Unpleasant,32.0,18.0,2022
+903,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-02-14 09:30:00,2187.0,Other,Odour free,32.0,18.0,2022
+904,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-02-21 09:30:00,2201.0,Other,Unpleasant,38.0,21.0,2022
+905,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-03-01 09:30:00,2140.0,Other,Unpleasant,31.0,20.0,2022
+906,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-03-11 09:30:00,1994.0,Other,Unpleasant,32.0,20.0,2022
+907,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-03-21 09:30:00,1758.0,Other,Unpleasant,38.0,26.0,2022
+908,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-04-01 09:30:00,2176.0,Other,Unpleasant,26.0,24.0,2022
+909,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-04-11 09:30:00,2060.0,Other,Unpleasant,19.0,23.0,2022
+910,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-04-21 09:30:00,1365.0,Other,Unpleasant,21.0,21.0,2022
+911,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-05-02 09:30:00,1886.0,Other,Unpleasant,26.0,29.0,2022
+912,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-05-11 09:30:00,1852.0,Other,Unpleasant,24.0,28.0,2022
+913,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-05-23 09:40:00,2081.0,Other,Unpleasant,27.0,28.0,2022
+914,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-06-01 09:30:00,2160.0,Other,Unpleasant,30.0,28.0,2022
+915,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-06-13 09:30:00,2257.0,Other,Unpleasant,23.0,28.0,2022
+916,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-06-21 09:20:00,1944.0,Other,Unpleasant,26.0,27.0,2022
+917,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-07-01 09:30:00,1685.0,Other,Unpleasant,23.0,27.0,2022
+918,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-07-11 09:30:00,1259.0,Other,Unpleasant,32.0,24.0,2022
+919,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-07-21 09:30:00,1297.0,Other,Unpleasant,65.0,26.0,2022
+920,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-08-01 09:30:00,1627.0,Other,Unpleasant,23.0,25.0,2022
+921,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-08-11 09:35:00,1746.0,Other,Unpleasant,33.0,25.0,2022
+922,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-08-22 09:30:00,418.0,Brown,Odour free,36.0,24.0,2022
+923,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-09-01 09:30:00,490.0,Light Brown,Odour free,33.0,27.0,2022
+924,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-09-12 09:30:00,843.0,Dark Brown,odour free,11.0,27.0,2022
+925,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-09-21 09:30:00,460.0,Light Brown,Unpleasant,9.0,21.0,2022
+926,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-10-03 09:30:00,1228.0,Other,Unpleasant,28.0,27.0,2022
+927,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-10-11 09:30:00,682.0,Other,Unpleasant,16.0,27.0,2022
+928,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-10-21 09:30:00,636.0,Light Brown,odour free,7.0,26.0,2022
+929,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-11-01 09:30:00,1790.0,Other,odour free,10.0,26.0,2022
+930,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-11-14 09:30:00,1764.0,,,8.0,26.0,2022
+931,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-11-21 09:30:00,1188.0,Light Brown,Unpleasant,13.0,23.0,2022
+932,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-12-01 09:30:00,1893.0,Other,Unpleasant,25.0,19.0,2022
+933,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-12-12 09:30:00,1912.0,Other,Unpleasant,24.0,23.0,2022
+934,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2022-12-21 09:30:00,1483.0,Other,Unpleasant,26.0,19.0,2022
+935,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-01-02 09:30:00,2030.0,,,26.0,21.0,2023
+936,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-01-11 09:30:00,1303.0,Other,Unpleasant,25.0,21.0,2023
+937,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-01-23 09:30:00,2680.0,Other,Unpleasant,8.0,18.0,2023
+938,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-02-01 09:30:00,2098.0,Other,Unpleasant,10.0,20.0,2023
+939,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-02-13 09:30:00,1180.0,Other,Unpleasant,9.0,20.0,2023
+940,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-02-21 09:30:00,1630.0,Other,odour free,7.0,20.0,2023
+941,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-03-01 09:35:00,1208.0,Other,Unpleasant,28.0,26.0,2023
+942,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-03-13 09:30:00,1996.0,Other,Unpleasant,26.0,26.0,2023
+943,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-03-21 09:30:00,2491.0,Other,Unpleasant,31.0,26.0,2023
+944,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-04-02 09:30:00,1242.0,Light Brown,Unpleasant,20.0,28.0,2023
+945,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-04-11 09:30:00,2489.0,Light Brown,Unpleasant,18.0,27.0,2023
+946,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-04-23 09:30:00,2414.0,Other,Unpleasant,32.0,28.0,2023
+947,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-05-01 09:30:00,2441.0,Brown,odour free,10.0,28.0,2023
+948,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-05-11 09:35:00,2365.0,Brown,Unpleasant,34.0,28.0,2023
+949,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-05-22 09:30:00,1520.0,Brown,Unpleasant,61.0,28.0,2023
+950,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-06-01 09:30:00,2156.0,Light Brown,Unpleasant,12.0,28.0,2023
+951,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-06-12 09:30:00,2510.0,Brown,Unpleasant,15.0,29.0,2023
+952,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-06-21 09:30:00,2806.0,Light Brown,Unpleasant,7.0,28.0,2023
+953,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-07-03 08:30:00,1195.0,Light Brown,odour free,1.0,28.0,2023
+954,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-07-11 09:30:00,935.0,Light Brown,Unpleasant,1.0,28.0,2023
+955,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-07-21 09:30:00,886.0,Light Brown,odour free,3.0,28.0,2023
+956,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-08-01 09:30:00,864.0,Other,Unpleasant,8.0,27.0,2023
+957,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-08-10 09:30:00,908.0,Light Brown,Unpleasant,5.0,28.0,2023
+958,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-08-21 09:30:00,1304.0,Other,Unpleasant,7.0,28.0,2023
+959,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-09-01 09:30:00,2097.0,Other,Unpleasant,7.0,27.0,2023
+960,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-09-11 09:30:00,1156.0,Light Brown,Unpleasant,5.0,27.0,2023
+961,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-09-21 09:30:00,437.0,Light Brown,Unpleasant,52.0,27.0,2023
+962,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-10-03 09:30:00,687.0,Light Brown,Odour free,7.0,27.0,2023
+963,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-10-11 09:30:00,834.0,Other,Unpleasant,13.0,27.0,2023
+964,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-10-20 09:30:00,1502.0,Other,Unpleasant,7.0,26.0,2023
+965,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-11-01 09:30:00,1226.0,Other,Unpleasant,5.0,24.0,2023
+966,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-11-13 09:30:00,2221.0,Other,Unpleasant,9.0,24.0,2023
+967,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-11-21 09:30:00,1346.0,Other,Unpleasant,1.0,23.0,2023
+968,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-12-01 09:30:00,1073.0,Other,Unpleasant,18.0,20.0,2023
+969,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-12-11 09:30:00,1254.0,Other,Unpleasant,10.0,21.9,2023
+970,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2023-12-21 09:35:00,1810.0,Other,Unpleasant,15.0,22.0,2023
+971,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-01-01 09:30:00,2322.0,Other,Unpleasant,18.0,22.0,2024
+972,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-01-11 09:30:00,1724.0,Other,Unpleasant,10.0,21.0,2024
+973,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-01-22 09:30:00,2180.0,Other,Unpleasant,15.0,21.0,2024
+974,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-02-01 09:30:00,1746.0,Other,Unpleasant,18.0,23.0,2024
+975,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-02-12 09:30:00,1820.0,Other,Unpleasant,10.0,21.0,2024
+976,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-02-21 09:30:00,2325.0,Other,odour free,15.0,25.7,2024
+977,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-03-01 08:30:00,1760.0,Other,Unpleasant,17.0,26.0,2024
+978,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-03-11 08:30:00,2441.0,Other,Unpleasant,9.0,25.0,2024
+979,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-03-21 08:30:00,2608.0,Other,Unpleasant,14.0,27.0,2024
+980,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-04-01 09:30:00,1612.0,Other,Unpleasant,10.0,28.0,2024
+981,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-04-15 09:30:00,1668.0,Light Brown,Unpleasant,10.0,21.0,2024
+982,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-04-22 09:30:00,2402.0,Light Brown,odour free,15.0,31.0,2024
+983,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-05-01 09:30:00,2445.0,Light Brown,odour free,8.0,29.0,2024
+984,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-05-13 09:30:00,2521.0,Light Brown,odour free,8.0,29.0,2024
+985,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-05-21 09:30:00,1617.0,Light Brown,Unpleasant,9.0,32.6,2024
+986,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-06-03 09:30:00,1470.0,Other,Unpleasant,27.0,32.0,2024
+987,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-06-11 09:30:00,2541.0,Light Brown,odour free,19.0,32.0,2024
+988,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-06-21 09:30:00,1536.0,Other,Unpleasant,26.0,31.0,2024
+989,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-07-01 09:30:00,1324.0,Other,Unpleasant,34.0,29.0,2024
+990,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-07-11 09:30:00,2222.0,Other,Odour free,29.0,31.0,2024
+991,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-07-22 09:30:00,1452.0,Other,Odour free,26.0,30.0,2024
+992,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-08-01 09:30:00,963.0,Other,Unpleasant,15.0,30.0,2024
+993,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-08-12 09:30:00,1724.0,Other,Unpleasant,15.0,29.6,2024
+994,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-08-21 09:30:00,912.0,Light Brown,Unpleasant,9.0,31.0,2024
+995,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-09-02 09:30:00,476.0,Light Brown,odour free,16.0,31.0,2024
+996,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-09-11 09:30:00,470.0,Light Brown,odour free,21.0,29.2,2024
+997,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-09-23 09:30:00,852.0,Clear,odour free,11.0,29.2,2024
+998,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-10-03 09:40:00,1172.0,Other,Odour free,14.0,30.1,2024
+999,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-10-14 09:40:00,1667.0,Other,Unpleasant,10.0,24.0,2024
+1000,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-10-21 09:40:00,2120.0,Other,Unpleasant,9.0,29.3,2024
+1001,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-11-01 09:30:00,1396.0,Other,odour free,4.0,28.4,2024
+1002,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-11-12 09:30:00,1990.0,Other,Unpleasant,5.0,26.0,2024
+1003,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-11-21 09:30:00,1861.0,Other,Unpleasant,4.0,22.6,2024
+1004,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-12-02 09:45:00,2168.0,Other,Unpleasant,4.0,19.9,2024
+1005,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-12-11 09:30:00,2153.0,Other,Unpleasant,2.0,16.4,2024
+1006,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2024-12-23 09:30:00,2492.0,Other,Unpleasant,3.0,21.9,2024
+1007,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2025-01-01 09:10:00,1965.0,Other,Unpleasant,4.0,21.5,2025
+1008,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2025-01-12 09:40:00,2090.0,Other,Unpleasant,4.0,19.5,2025
+1009,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2025-01-21 09:11:00,1573.0,Other,Unpleasant,3.0,22.2,2025
+1010,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2025-02-03 09:30:00,2390.0,Other,Unpleasant,3.0,21.9,2025
+1011,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2025-02-11 09:35:00,1975.0,Other,Unpleasant,2.0,23.0,2025
+1012,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2025-02-21 09:40:00,1965.0,Other,Unpleasant,3.0,26.0,2025
+1013,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2025-03-03 09:36:00,2384.0,Other,Unpleasant,4.0,27.0,2025
+1014,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2025-03-11 09:38:00,2465.0,Other,Unpleasant,4.0,27.0,2025
+1015,Vautha,CWC,24,Gujarat,450,Kheda,KHEDA,-,-,Sabarmati,Sabarmati,-,-,-,Sabarmati,22.65027778,72.535,2025-03-21 09:39:00,2319.0,Other,Unpleasant,3.0,27.2,2025
+1016,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2022-06-01 10:30:00,1800.0,Clear,odour free,12.0,28.0,2022
+1017,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2022-06-13 10:30:00,1144.0,Clear,Odour free,11.0,28.0,2022
+1018,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2022-06-21 10:30:00,915.0,Clear,odour free,4.0,27.0,2022
+1019,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2022-07-01 10:30:00,794.0,Clear,odour free,5.0,27.0,2022
+1020,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2022-07-11 10:30:00,940.0,Clear,odour free,26.0,24.0,2022
+1021,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2022-07-21 10:30:00,658.0,Brown,odour free,67.0,26.0,2022
+1022,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2022-08-01 10:30:00,496.0,Light Brown,odour free,69.0,25.0,2022
+1023,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2022-08-11 10:30:00,773.0,Light Brown,odour free,11.0,25.0,2022
+1024,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2022-08-23 10:30:00,379.0,Light Brown,odour free,13.0,24.0,2022
+1025,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2023-09-21 10:30:00,344.0,Brown,odour free,60.0,27.0,2023
+1026,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2023-10-03 10:30:00,555.0,Light Brown,Odour free,15.0,27.0,2023
+1027,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2023-10-11 10:30:00,613.0,Light Green,Odour free,13.0,27.0,2023
+1028,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2023-10-20 10:30:00,696.0,Light Green,odour free,18.0,26.0,2023
+1029,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2023-11-01 10:30:00,613.0,Light Green,odour free,1.0,24.0,2023
+1030,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2023-11-13 10:30:00,890.0,Light Brown,odour free,4.0,23.0,2023
+1031,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2023-11-21 10:30:00,826.0,Light Green,Odour free,3.0,23.0,2023
+1032,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2024-09-02 09:30:00,353.0,Light Brown,odour free,3.0,30.0,2024
+1033,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2024-09-11 09:00:00,401.0,Clear,odour free,4.0,29.0,2024
+1034,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2024-09-23 10:00:00,521.0,Brown,odour free,3.0,30.5,2024
+1035,Watrak,CWC,24,Gujarat,438,Ahmedabad,DHOLKA,-,-,Sabarmati,Sabarmati,Watrak,-,-,Watrak,22.65166667,72.54972222,2024-10-03 10:00:00,504.0,Light Brown,chlorinous,4.0,30.3,2024

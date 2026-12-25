@@ -1,0 +1,5 @@
+- pandas: works with CSV datasets.
+- numpy: numerical calculations.
+- train_test_split: separates training and testing records.
+- SimpleImputer: fills missing values.
+- MAE, RMSE, R²: evaluate prediction performance.
